@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	inertia "github.com/rapide-go/inertia-go-go"
+	inertia "github.com/rapide-go/inertia-go"
 )
 
 type User struct {

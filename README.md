@@ -1,4 +1,4 @@
-# github.com/rapide-go/inertia-go-go
+# github.com/rapide-go/inertia-go
 
 **Framework-agnostic, zero-dependency, security-hardened Inertia.js v3 server adapter for Go 1.27+.**
 
@@ -21,7 +21,7 @@ Works out of the box with Go's standard `net/http` (`http.ServeMux`, Chi, Echo, 
 ## Installation
 
 ```bash
-go get github.com/rapide-go/inertia-go-go@v0.1.0
+go get github.com/rapide-go/inertia-go@v0.1.0
 ```
 
 ---
@@ -35,7 +35,7 @@ import (
     "context"
     "net/http"
 
-    "github.com/rapide-go/inertia-go-go"
+    "github.com/rapide-go/inertia-go"
 )
 
 func main() {
